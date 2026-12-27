@@ -62,3 +62,4 @@ Learn the keyboard shortcuts for adding sibling and child topics before you touc
 Simplemind and Simplemind Pro are trademarks of their respective owner. This page is an independent write-up and is not affiliated with or endorsed by the vendor. Feature availability may differ between Simplemind Pro Desktop releases.
 
 <!-- m:30610c7138 -->
+
